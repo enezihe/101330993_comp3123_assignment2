@@ -1,0 +1,69 @@
+# ============================================
+# Node / Backend
+# ============================================
+backend/node_modules/
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+backend/package-lock.json
+backend/.env
+backend/uploads/
+
+# Ignore logs
+backend/logs
+backend/*.log
+backend/logs/*.log
+
+# Ignore runtime files
+backend/pids
+backend/tmp
+backend/.DS_Store
+
+# ============================================
+# Frontend (React)
+# ============================================
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/package-lock.json
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.DS_Store
+
+# CRA cache
+frontend/.eslintcache
+
+# ============================================
+# Root Level Ignores
+# ============================================
+node_modules/
+*.log
+.DS_Store
+.env
+*.env
+npm-debug.log*
+
+# Vscode & IDE files
+.vscode/
+.idea/
+*.swp
+
+# Mac generated files
+._*
+.Spotlight-V100
+.Trashes
+
+# ============================================
+# Docker / Containers
+# ============================================
+docker-data/
+mongo_data/
+*.pid
+*.pid.lock
+
+# Prevent accidental image uploads
+*.png
+*.jpg
+*.jpeg
+*.gif
